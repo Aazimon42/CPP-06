@@ -6,7 +6,7 @@
 /*   By: edi-maio <edi-maio@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/08 14:28:34 by edi-maio          #+#    #+#             */
-/*   Updated: 2026/06/14 17:34:08 by edi-maio         ###   ########.fr       */
+/*   Updated: 2026/06/16 15:18:37 by edi-maio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -114,5 +114,5 @@ void    ScalarConverter::convert(std::string str)
     else if (isDouble(str))
         printDouble(str, isDouble(str));
     else
-        std::cout << "arrete d'envoyer des saloperies" << std::endl;
+        std::cout << "WTF is this?????" << std::endl;
 }
